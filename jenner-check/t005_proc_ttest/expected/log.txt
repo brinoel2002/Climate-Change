@@ -1,0 +1,22 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA report.new_climate_data
+
+NOTE: Processing inline DATALINES (96 lines)
+
+NOTE: Read 96 rows from DATALINES.
+NOTE: Wrote report.new_climate_data (96 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to t-Test for Temperatures between 1963 and 2023.
+NOTE: PROC TTEST data=report.new_climate_data
+
+NOTE: ODS plot written: ttest_summary.spec.json
+NOTE: PROC TTEST ODS Graphics generated.
+NOTE: PROC TTEST statement used.
+NOTE: Option TITLE changed to t-Test for Temperatures between 1975 and 2023.
+NOTE: PROC TTEST data=report.new_climate_data
+
+NOTE: ODS plot written: ttest_summary.spec.json
+NOTE: PROC TTEST ODS Graphics generated.
+NOTE: PROC TTEST statement used.

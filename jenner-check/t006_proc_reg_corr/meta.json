@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_proc_reg_corr",
+  "source_file": "ClimateChangeCode.sas",
+  "source_blob_sha": "93c0c5cb1e3597b7c813ad014e901cd5f3e2a2b9",
+  "source_commit": "dcf303def407899ced9a8a23446df96e557152ff",
+  "notes": "Exercises the PROC CORR correlation matrix (TEMP DEWP WDSP MAX) and the PROC REG simple linear regression of TEMP on DEWP from the EDA / Statistical Methods sections. report.new_climate_data reconstructed via inline DATALINES from the same 96-row real sample used across this bundle set. PROC CORR / PROC REG calls unmodified from source; PROC REG produces real diagnostic plots (fit plot, residuals, Cook's D, Q-Q) against the sampled data."
+}

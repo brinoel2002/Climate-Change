@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_proc_ttest",
+  "source_file": "ClimateChangeCode.sas",
+  "source_blob_sha": "93c0c5cb1e3597b7c813ad014e901cd5f3e2a2b9",
+  "source_commit": "dcf303def407899ced9a8a23446df96e557152ff",
+  "notes": "Exercises two PROC TTEST calls comparing temperature across years (1963 vs 2023, 1975 vs 2023) from the Statistical Methods section. report.new_climate_data reconstructed via inline DATALINES from the same 96-row real sample used across this bundle set, interleaved by year so both endpoint years (1963/1975/2023) survive options obs=100. PROC TTEST calls unmodified from source."
+}

@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-08-19T08:09:12Z",
+  "_captured_run_id": "r_d15bd83eaadc432c9f401ff321c3460f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 96 rows from DATALINES.",
+    "NOTE: DATA report.new_climate_data",
+    "NOTE: PROC ANOVA data=report.new_climate_data",
+    "NOTE: PROC ANOVA: 96 observations, 1 effects analyzed"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

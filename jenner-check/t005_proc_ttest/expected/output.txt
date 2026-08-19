@@ -1,0 +1,56 @@
+                                     t-Test for Temperatures between 1963 and 2023
+
+                         The TTEST Procedure                          
+                           Variable:  TEMP                            
+
+YEAR               N      Mean   Std Dev   Std Err   Minimum   Maximum
+----------  --------  --------  --------  --------  --------  --------
+1963              16   61.0875    6.9036    1.7259   52.8000   73.2000
+2023              16   62.0875    6.1207    1.5302   52.7000   73.0000
+Diff (1-2)             -1.0000                                        
+
+YEAR        Lower CL Mean      Mean  Upper CL Mean  Lower CL Std Dev   Std Dev  Upper CL Std Dev
+----------  -------------  --------  -------------  ----------------  --------  ----------------
+1963              57.4088   61.0875        64.7662            5.0997    6.9036           10.6847
+2023              58.8260   62.0875        65.3490            4.5214    6.1207            9.4729
+Diff (1-2)        -5.7106   -1.0000         3.7106            5.2133    6.5239            8.7203
+
+Method         Variances        DF   t Value  Pr > |t|
+-------------  ---------  --------  --------  --------
+Pooled         Equal            30     -0.43    0.6677
+Satterthwaite  Unequal        29.6     -0.43    0.6678
+
+   Equality of Variances    
+
+Method     F Value    Pr > F
+--------  --------  --------
+Folded F      1.27    0.6470
+
+                                     t-Test for Temperatures between 1975 and 2023
+
+                         The TTEST Procedure                          
+                           Variable:  TEMP                            
+
+YEAR               N      Mean   Std Dev   Std Err   Minimum   Maximum
+----------  --------  --------  --------  --------  --------  --------
+1975              16   59.8688    6.2767    1.5692   50.1000   70.0000
+2023              16   62.0875    6.1207    1.5302   52.7000   73.0000
+Diff (1-2)             -2.2188                                        
+
+YEAR        Lower CL Mean      Mean  Upper CL Mean  Lower CL Std Dev   Std Dev  Upper CL Std Dev
+----------  -------------  --------  -------------  ----------------  --------  ----------------
+1975              56.5241   59.8688        63.2134            4.6366    6.2767            9.7144
+2023              58.8260   62.0875        65.3490            4.5214    6.1207            9.4729
+Diff (1-2)        -6.6949   -2.2188         2.2574            4.9538    6.1992            8.2863
+
+Method         Variances        DF   t Value  Pr > |t|
+-------------  ---------  --------  --------  --------
+Pooled         Equal            30     -1.01    0.3195
+Satterthwaite  Unequal        30.0     -1.01    0.3195
+
+   Equality of Variances    
+
+Method     F Value    Pr > F
+--------  --------  --------
+Folded F      1.05    0.9236
+

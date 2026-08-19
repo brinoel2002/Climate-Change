@@ -1,0 +1,24 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA report.new_climate_data
+
+NOTE: Processing inline DATALINES (96 lines)
+
+NOTE: Read 96 rows from DATALINES.
+NOTE: Wrote report.new_climate_data (96 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to One-Way ANOVA for Temperatures Across Years.
+NOTE: PROC ANOVA data=report.new_climate_data
+
+NOTE: PROC ANOVA: using Python wrapper for advanced features
+NOTE: ODS plot written: anova_boxplot.spec.json
+NOTE: ODS plot written: anova_diagnostics.spec.json
+NOTE: PROC ANOVA: 96 observations, 1 effects analyzed
+NOTE: Option TITLE changed to One-Way ANOVA for Temperatures Across Sea Level Pressure Ranges.
+NOTE: PROC ANOVA data=report.new_climate_data
+
+NOTE: PROC ANOVA: using Python wrapper for advanced features
+NOTE: ODS plot written: anova_boxplot.spec.json
+NOTE: ODS plot written: anova_diagnostics.spec.json
+NOTE: PROC ANOVA: 96 observations, 1 effects analyzed
