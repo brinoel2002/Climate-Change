@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_proc_sgplot",
+  "source_file": "ClimateChangeCode.sas",
+  "source_blob_sha": "93c0c5cb1e3597b7c813ad014e901cd5f3e2a2b9",
+  "source_commit": "dcf303def407899ced9a8a23446df96e557152ff",
+  "notes": "Exercises the two side-by-side PROC SGPLOT vbox calls (temperature by season, temperature by year) with the source script's axis labels, from the EDA section. report.new_climate_data reconstructed via inline DATALINES from the same 96-row real sample used across this bundle set. PROC SGPLOT calls unmodified from source; both produce real chart output (SVG/PNG) against the sampled data."
+}

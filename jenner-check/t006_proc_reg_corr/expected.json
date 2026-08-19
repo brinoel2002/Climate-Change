@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-08-19T08:09:16Z",
+  "_captured_run_id": "r_d1b7cb4a34fb4244890d9a2b29c10352",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 96 rows from DATALINES.",
+    "NOTE: DATA report.new_climate_data",
+    "NOTE: PROC CORR data=report.new_climate_data",
+    "NOTE: PROC REG data=report.new_climate_data"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

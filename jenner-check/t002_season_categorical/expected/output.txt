@@ -1,0 +1,53 @@
+                                   Frequency Tables for Derived Categorical Variables
+
+                                                   The FREQ Procedure
+
+                                  Cumulative    Cumulative
+YEAR    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------
+1963           16     16.67           16        16.67
+1975           16     16.67           32        33.33
+1987           16     16.67           48        50.00
+1999           16     16.67           64        66.67
+2011           16     16.67           80        83.33
+2023           16     16.67           96       100.00
+
+                                    Cumulative    Cumulative
+SEASON    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+Fall             24     25.00           24        25.00
+Spring           24     25.00           48        50.00
+Summer           24     25.00           72        75.00
+Winter           24     25.00           96       100.00
+
+                                             Cumulative    Cumulative
+SLP_CAT            Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------------
+High Pressure             21     21.88           21        21.88
+Low Pressure              30     31.25           51        53.12
+Normal Pressure           45     46.88           96       100.00
+
+                                                 Cumulative    Cumulative
+VISIB_CAT              Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------------------
+High Visibility               27     28.12           27        28.12
+Low Visibility                18     18.75           45        46.88
+Moderate Visibility           51     53.12           96       100.00
+                                   Frequency Tables for Derived Categorical Variables
+
+
+  Obs  YEAR          SLP_CAT            VISIB_CAT   DATE  TEMP  DEWP  WDSP   MAX     DATE_ID  SEASON
+-----  ----  ---------------  -------------------  -----  ----  ----  ----  ----  ----------  ------
+    1  1963  High Pressure    Low Visibility        1096    55  42.6   3.1    68  01/01/1963  Winter
+    2  1975  High Pressure    High Visibility       5479  54.1  20.8   6.3  66.9  01/01/1975  Winter
+    3  1987  High Pressure    Moderate Visibility   9862  54.9  48.3   4.7  66.6  01/01/1987  Winter
+    4  1999  Normal Pressure  Low Visibility       14245  53.5  49.2   3.7    66  01/01/1999  Winter
+    5  2011  High Pressure    Moderate Visibility  18628  50.9  26.9   5.2  60.1  01/01/2011  Winter
+    6  2023  Low Pressure     Moderate Visibility  23011  57.7    52  13.5    61  01/01/2023  Winter
+    7  1963  High Pressure    Low Visibility        1119  52.8    48   5.6  60.1  01/24/1963  Winter
+    8  1975  High Pressure    High Visibility       5502  56.5  43.9   4.1  71.1  01/24/1975  Winter
+    9  1987  High Pressure    High Visibility       9885  54.9    46   5.6    63  01/24/1987  Winter
+   10  1999  Normal Pressure  Moderate Visibility  14268  56.3  54.7   5.7    63  01/24/1999  Winter
+
+... 86 more observations (showing 10 of 96)
+

@@ -1,0 +1,166 @@
+                                      One-Way ANOVA for Temperatures Across Years
+
+
+               The ANOVA Procedure               
+             Class Level Information             
+
+Class       Levels  Values                       
+--------  --------  -----------------------------
+YEAR             6  1963 1975 1987 1999 2011 2023
+
+Number of Observations Read        96
+Number of Observations Used        96
+
+Dependent Variable: TEMP
+
+Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+--------------------------------------------------------------------------------
+YEAR                     5        158.4443         31.6889       0.84     0.5282
+Error                   90       3415.2281         37.9470          .          .
+Corrected Total         95       3573.6724                          .          .
+
+R-Square: 0.0443  Root MSE: 6.1601  Mean: 61.4198
+
+
+Tukey's Studentized Range (HSD) Test for TEMP
+
+Alpha                            0.05
+Error Degrees of Freedom         90
+Error Mean Square                37.946979
+
+Level of          -----------YEAR----------
+YEAR                  N         Mean      Std Dev
+
+1963                 16      61.0875       6.9036
+1975                 16      59.8688       6.2767
+1987                 16      63.8438       7.0336
+1999                 16      60.4062       5.3643
+2011                 16      61.2250       4.9915
+2023                 16      62.0875       6.1207
+
+Comparisons significant at the 0.05 level are indicated by ***.
+
+Comparison             Difference      Std Err         Lower CL         Upper CL  Significant
+--------------------------------------------------------------------------------------------
+1987 - 2023                1.7562       2.1779          -4.5859           8.0984             
+1987 - 2011                2.6187       2.1779          -3.7234           8.9609             
+1963 - 1987               -2.7563       2.1779          -9.0984           3.5859             
+1987 - 1999                3.4375       2.1779          -2.9047           9.7797             
+1975 - 1987               -3.9750       2.1779         -10.3172           2.3672             
+2011 - 2023               -0.8625       2.1779          -7.2047           5.4797             
+1963 - 2023               -1.0000       2.1779          -7.3422           5.3422             
+1999 - 2023               -1.6813       2.1779          -8.0234           4.6609             
+1975 - 2023               -2.2188       2.1779          -8.5609           4.1234             
+1963 - 2011               -0.1375       2.1779          -6.4797           6.2047             
+1999 - 2011               -0.8188       2.1779          -7.1609           5.5234             
+1975 - 2011               -1.3562       2.1779          -7.6984           4.9859             
+1963 - 1999                0.6812       2.1779          -5.6609           7.0234             
+1963 - 1975                1.2187       2.1779          -5.1234           7.5609             
+1975 - 1999               -0.5375       2.1779          -6.8797           5.8047             
+
+
+T tests (LSD) Fisher's Least Significant Difference for TEMP
+
+Alpha                            0.05
+Error Degrees of Freedom         90
+Error Mean Square                37.946979
+
+Level of          -----------YEAR----------
+YEAR                  N         Mean      Std Dev
+
+1963                 16      61.0875       6.9036
+1975                 16      59.8688       6.2767
+1987                 16      63.8438       7.0336
+1999                 16      60.4062       5.3643
+2011                 16      61.2250       4.9915
+2023                 16      62.0875       6.1207
+
+Comparisons significant at the 0.05 level are indicated by ***.
+
+Comparison             Difference      Std Err         Lower CL         Upper CL  Significant
+--------------------------------------------------------------------------------------------
+1987 - 2023                1.7562       2.1779          -2.5706           6.0831             
+1987 - 2011                2.6187       2.1779          -1.7081           6.9456             
+1963 - 1987               -2.7563       2.1779          -7.0831           1.5706             
+1987 - 1999                3.4375       2.1779          -0.8893           7.7643             
+1975 - 1987               -3.9750       2.1779          -8.3018           0.3518             
+2011 - 2023               -0.8625       2.1779          -5.1893           3.4643             
+1963 - 2023               -1.0000       2.1779          -5.3268           3.3268             
+1999 - 2023               -1.6813       2.1779          -6.0081           2.6456             
+1975 - 2023               -2.2188       2.1779          -6.5456           2.1081             
+1963 - 2011               -0.1375       2.1779          -4.4643           4.1893             
+1999 - 2011               -0.8188       2.1779          -5.1456           3.5081             
+1975 - 2011               -1.3562       2.1779          -5.6831           2.9706             
+1963 - 1999                0.6812       2.1779          -3.6456           5.0081             
+1963 - 1975                1.2187       2.1779          -3.1081           5.5456             
+1975 - 1999               -0.5375       2.1779          -4.8643           3.7893             
+
+
+                            One-Way ANOVA for Temperatures Across Sea Level Pressure Ranges
+
+
+                     The ANOVA Procedure                      
+                   Class Level Information                    
+
+Class       Levels  Values                                    
+--------  --------  ------------------------------------------
+SLP_CAT          3  High Pressure Low Pressure Normal Pressure
+
+Number of Observations Read        96
+Number of Observations Used        96
+
+Dependent Variable: TEMP
+
+Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+--------------------------------------------------------------------------------
+SLP_CAT                  2        718.9159        359.4579      11.71     0.0000
+Error                   93       2854.7565         30.6963          .          .
+Corrected Total         95       3573.6724                          .          .
+
+R-Square: 0.2012  Root MSE: 5.5404  Mean: 61.4198
+
+
+Tukey's Studentized Range (HSD) Test for TEMP
+
+Alpha                            0.05
+Error Degrees of Freedom         93
+Error Mean Square                30.696307
+
+Level of          -----------SLP_CAT----------
+SLP_CAT               N         Mean      Std Dev
+
+High Pressure        21      56.7714       3.9493
+Low Pressure         30      64.3833       5.5837
+Normal Pressure      45      61.6133       6.1027
+
+Comparisons significant at the 0.05 level are indicated by ***.
+
+Comparison             Difference      Std Err         Lower CL         Upper CL  Significant
+--------------------------------------------------------------------------------------------
+Low Pressure - Normal Pressure       2.7700       1.3059          -0.3404           5.8804             
+High Pressure - Low Pressure      -7.6119       1.5764         -11.3665          -3.8573          ***
+High Pressure - Normal Pressure      -4.8419       1.4642          -8.3293          -1.3545          ***
+
+
+T tests (LSD) Fisher's Least Significant Difference for TEMP
+
+Alpha                            0.05
+Error Degrees of Freedom         93
+Error Mean Square                30.696307
+
+Level of          -----------SLP_CAT----------
+SLP_CAT               N         Mean      Std Dev
+
+High Pressure        21      56.7714       3.9493
+Low Pressure         30      64.3833       5.5837
+Normal Pressure      45      61.6133       6.1027
+
+Comparisons significant at the 0.05 level are indicated by ***.
+
+Comparison             Difference      Std Err         Lower CL         Upper CL  Significant
+--------------------------------------------------------------------------------------------
+Low Pressure - Normal Pressure       2.7700       1.3059           0.1768           5.3632          ***
+High Pressure - Low Pressure      -7.6119       1.5764         -10.7423          -4.4815          ***
+High Pressure - Normal Pressure      -4.8419       1.4642          -7.7495          -1.9343          ***
+
+

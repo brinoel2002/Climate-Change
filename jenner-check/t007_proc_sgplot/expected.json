@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-08-19T08:09:18Z",
+  "_captured_run_id": "r_27c33f66ce4c47ba9bdeea787e4e6628",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 96 rows from DATALINES.",
+    "NOTE: DATA report.new_climate_data",
+    "NOTE: PROC SGPLOT data=report.new_climate_data",
+    "NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

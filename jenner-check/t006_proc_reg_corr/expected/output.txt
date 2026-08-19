@@ -1,0 +1,46 @@
+                                     Correlation Matrix for Quantitative Variables
+
+                    The CORR Procedure
+                   4 Variables:    TEMP   DEWP   WDSP   MAX
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+TEMP            96  61.41979   6.13332  5896.30000  50.10000   82.70000
+DEWP            96  51.18646   9.62843  4913.90000  20.80000   64.50000
+WDSP            96   6.59271   2.14997   632.90000   1.70000   14.10000
+MAX             96  69.65208   7.20923  6686.60000  57.90000  100.90000
+   Pearson Correlation Coefficients, N = 96
+          Prob > |r| under H0: Rho=0
+                TEMP      DEWP      WDSP       MAX
+--------  --------  --------  --------  --------
+TEMP       1.00000   0.67340   0.02296   0.89072
+              .       <.0001    0.8243    <.0001
+DEWP       0.67340   1.00000   0.03021   0.41989
+            <.0001      .       0.7702    <.0001
+WDSP       0.02296   0.03021   1.00000  -0.13014
+            0.8243    0.7702      .       0.2063
+MAX        0.89072   0.41989  -0.13014   1.00000
+            <.0001    <.0001    0.2063      .
+                                   Simple Linear Regression Dew Point vs. Temperature
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                                Dependent Variable: TEMP                                                
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1      1620.56110   1620.56110     77.99    <.0001
+Error                  94      1953.11130     20.77778                    
+Corrected Total        95      3573.67240                                 
+
+Root MSE           4.55826    R-Square            0.4535
+Dependent Mean      61.41979    Adj R-Sq            0.4477
+Coeff Var          7.42149
+
+                       Parameter Estimates                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------  --------------  --------  --------
+Intercept         1  39.46292         2.52936     15.60    <.0001
+DEWP              1   0.42896         0.04857      8.83    <.0001
+
